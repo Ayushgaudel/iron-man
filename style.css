@@ -12,7 +12,7 @@ padding: 20px;
 width: 100%;
 background: url(background.webp);
 background-position: center;
-background-size: cover;
+background-size: contain;
 height: 80vh;
 position: relative;
 font-family: serif;
@@ -25,4 +25,44 @@ font-family: serif;
     padding: 15px 0;
     align-items: center;
     justify-content: space-between;
+}
+
+.navbar .logo{
+width: 160px;
+cursor: pointer;
+margin-top: auto;
+margin-left: 20px;
+
+
+
+}
+
+
+
+ul{
+
+margin-top: -4%;
+
+
+}
+
+
+ul li{
+
+list-style: none;
+display: inline-block;
+
+padding: 10px 16px;
+
+}
+
+
+
+ul li a{
+
+font-size: 32px;
+font-weight: bold;
+color: rgb(77, 255, 0);
+margin-top: -3%;
+
 }
