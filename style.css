@@ -106,3 +106,45 @@ color: rgb(255, 1, 94);
 
 
 }
+
+
+button{
+
+    color: rgb(255, 255, 255);
+    background-color: rgb(3, 0, 5);
+    font-style: italic;
+    font-weight: bolder;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+
+    background-color: rgb(255, 128, 0)
+
+
+}
+
+
+
+
+body{
+
+
+margin: 0;
+background-image: url("white background.webp");
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+
+
+
+
+
+
+
+
+
+
