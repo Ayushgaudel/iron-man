@@ -1,0 +1,28 @@
+*{
+
+margin: 20px;
+padding: 20px;
+
+
+}
+
+
+
+.main{
+width: 100%;
+background: url(background.webp);
+background-position: center;
+background-size: cover;
+height: 80vh;
+position: relative;
+font-family: serif;
+}
+
+.navbar{
+    width: 80%;
+    display: flex;
+    margin: 20px;
+    padding: 15px 0;
+    align-items: center;
+    justify-content: space-between;
+}
