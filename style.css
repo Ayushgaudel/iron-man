@@ -84,7 +84,7 @@ color: rgb(255, 1, 94);
 
 }
 
-.info h1{
+.info h2{
 
     font-size: 100px;
      color: rgb(0, 0, 0);
@@ -141,9 +141,21 @@ background-size: cover;
 
 
 
+.info h3 {
+
+font-size: 20px;
+font-weight: bold;
+font-style: oblique;
+}
 
 
+.info h1 {
 
+    font-size: 100px;
+    letter-spacing: 10px;
+    line-height: 1px;
+
+}
 
 
 
